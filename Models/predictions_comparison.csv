@@ -1,0 +1,12 @@
+file,true_label,pred_v1,pred_v2,fall_prob_v2
+SA01_F01.txt,1,1,1,0.76
+SIM_D01.txt,0,0,0,0.01
+SIM_D02.txt,0,0,0,0.0
+SIM_D03.txt,0,0,0,0.0
+SIM_D04.txt,0,0,0,0.01
+SIM_D05.txt,0,0,0,0.0
+SIM_F01.txt,1,1,1,1.0
+SIM_F02.txt,1,1,1,1.0
+SIM_F03.txt,1,1,1,1.0
+SIM_F04.txt,1,1,1,1.0
+SIM_F05.txt,1,1,1,1.0

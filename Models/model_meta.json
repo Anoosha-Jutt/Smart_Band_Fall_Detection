@@ -1,0 +1,13 @@
+{
+  "bundle_file": "fall_logreg_bundle.pkl",
+  "features": [
+    "acc_mag_max",
+    "gyro_mag_max",
+    "post_acc_std"
+  ],
+  "classes": {
+    "0": "Non-Fall",
+    "1": "Fall"
+  },
+  "note": "Baseline trained on 11 files (1 real + 10 simulated); re-train on full SisFall dataset."
+}

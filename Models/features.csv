@@ -1,0 +1,12 @@
+file,label,samples,peak_index,acc_mag_max,win_acc_mean,win_acc_std,gyro_mag_max,post_acc_std,impact_ok,post_still_ok,candidate_fall_alert
+SA01_F01.txt,1,500,429,1597.27,929.41,276.7,1399.92,273.0,True,True,True
+SIM_D01.txt,0,500,206,655.01,402.4,129.78,633.48,114.85,False,True,False
+SIM_D02.txt,0,500,457,653.52,366.64,116.29,586.31,105.03,False,True,False
+SIM_D03.txt,0,500,463,666.86,379.72,110.96,568.25,104.07,False,True,False
+SIM_D04.txt,0,500,326,630.77,397.84,119.15,653.17,113.31,False,True,False
+SIM_D05.txt,0,500,217,655.37,378.48,121.01,647.84,106.29,False,True,False
+SIM_F01.txt,1,500,253,2877.67,343.04,599.72,2884.27,310.49,True,False,False
+SIM_F02.txt,1,500,253,2833.15,332.34,607.86,2824.54,307.68,True,False,False
+SIM_F03.txt,1,500,250,2612.51,335.19,570.58,2989.05,554.59,True,False,False
+SIM_F04.txt,1,500,251,2781.87,339.87,605.8,2749.66,507.67,True,False,False
+SIM_F05.txt,1,500,253,2836.45,344.17,600.93,2887.61,293.28,True,True,True

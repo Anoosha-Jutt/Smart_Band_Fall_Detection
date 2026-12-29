@@ -1,0 +1,14 @@
+{
+  "rows": 11,
+  "cv_splits": 5,
+  "cv_mean_acc": 0.9333,
+  "cv_std_acc": 0.1333,
+  "features": [
+    "acc_mag_max",
+    "gyro_mag_max",
+    "mma_mag_max",
+    "post_acc_std",
+    "acc_energy",
+    "post_to_peak_ratio"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "dataset_rows": 11,
+  "features": [
+    "acc_mag_max",
+    "gyro_mag_max",
+    "post_acc_std"
+  ],
+  "threshold_rule": {
+    "acc_mag_max": 1400,
+    "gyro_mag_max": 1000,
+    "post_acc_std": 600
+  },
+  "tuned_rule_accuracy": 1.0,
+  "logreg_accuracy": 1.0
+}

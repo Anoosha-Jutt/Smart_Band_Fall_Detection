@@ -1,0 +1,12 @@
+file,prediction,label,fall_probability
+SA01_F01.txt,1,FALL,0.76
+SIM_D01.txt,0,NON_FALL,0.01
+SIM_D02.txt,0,NON_FALL,0.0
+SIM_D03.txt,0,NON_FALL,0.0
+SIM_D04.txt,0,NON_FALL,0.01
+SIM_D05.txt,0,NON_FALL,0.0
+SIM_F01.txt,1,FALL,1.0
+SIM_F02.txt,1,FALL,1.0
+SIM_F03.txt,1,FALL,1.0
+SIM_F04.txt,1,FALL,1.0
+SIM_F05.txt,1,FALL,1.0

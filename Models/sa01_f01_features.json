@@ -1,0 +1,13 @@
+{
+  "file": "SA01_F01.txt",
+  "samples": 500,
+  "peak_index": 429,
+  "acc_mag_max": 1597.27,
+  "win_acc_mean": 929.41,
+  "win_acc_std": 276.7,
+  "gyro_mag_max": 1399.92,
+  "post_acc_std": 273.0,
+  "impact_ok": true,
+  "post_still_ok": true,
+  "candidate_fall_alert": true
+}
